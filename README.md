@@ -13,7 +13,7 @@ Avant cela, je suis disponible pour un **stage de fin de Bachelor en développem
 | Projet | Description | Technologies |
 |---|---|---|
 | [**Immo_API**](https://github.com/2005-DK/Immo_API) + [**app mobile**](https://github.com/2005-DK/frontend_API) | Gestion locative : biens, baux, loyers, quittances PDF, maintenance, messagerie, tableaux de bord | Laravel 12, Sanctum, MySQL, Docker, Flutter |
-| [**NutriScan**](https://github.com/2005-DK/nutriscan) | Estimer les calories d'un plat à partir d'une photo (93,9 % de précision) | Python, PyTorch, EfficientNet-B0, FastAPI |
+| [**NutriScan**](https://github.com/2005-DK/nutriscan) | Estimer les calories d'un plat à partir d'une photo (93,9 % de précision) · [**démo en ligne**](https://huggingface.co/spaces/APETI/nutriscan) | Python, PyTorch, EfficientNet-B0, FastAPI, ONNX |
 | [**Ega Bank API**](https://github.com/2005-DK/TP_JEE_GLSI-A-_GROUPE_8_2026) | API REST bancaire : clients, comptes, transactions, JWT | Java, Spring Boot, Postman / Newman |
 | [**NeoForce**](https://github.com/Dosseh2005/neoforce) | Coaching en musculation avec service IA qui génère les séances | Flutter, Laravel, FastAPI, scikit-learn, Mistral |
 
