@@ -2,7 +2,9 @@
 
 **Développeur Full-Stack & IA** · Bachelor 3 Développeur de solutions numériques à **Coding Factory (ESIEE-IT)**
 
-Je recherche un **stage de fin de Bachelor en développement** (2 mois, **juillet – août 2027**), puis une **alternance AI Engineer / Développeur Full-Stack** de 2 à 3 ans à partir de **septembre 2027** (Master ou cycle ingénieur).
+Je recherche une **alternance AI Engineer / Développeur Full-Stack** de 2 à 3 ans à partir de **septembre 2027** (Master ou cycle ingénieur).
+
+Avant cela, je suis disponible pour un **stage de fin de Bachelor en développement** (2 mois, **juillet – août 2027**).
 
 ---
 
